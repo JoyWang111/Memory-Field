@@ -1,0 +1,14 @@
+[
+  {
+    "id": "2bb6f5ff-6059-4201-b4d2-3311f1264f83",
+    "message": "love",
+    "createdAt": "2026-06-12T12:31:25.935Z",
+    "status": "pending"
+  },
+  {
+    "id": "c19e1d96-99a6-46e0-a538-0778cde4acf4",
+    "message": "love",
+    "createdAt": "2026-06-12T12:30:57.285Z",
+    "status": "approved"
+  }
+]

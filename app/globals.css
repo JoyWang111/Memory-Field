@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f5f0e8;
+  --warm-beige: #ede7d9;
+  --brown-gray: #3d3530;
+  --brown-light: #7a6e66;
+  --sage: #8a9e8c;
+  --sage-light: #b8c9b9;
+  --terracotta: #c4714a;
+  --off-white: #fdfaf5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-brown-gray font-inter font-light;
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+}
+
+@layer components {
+  .page-container {
+    @apply mx-auto w-full max-w-content px-[clamp(1.5rem,5vw,4rem)];
+  }
+
+  .section-spacing {
+    @apply py-28;
+  }
+
+  .page-title {
+    font-family: var(--font-cormorant);
+    font-weight: 400;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.2;
+    color: var(--brown-gray);
+  }
+
+  .hero-title {
+    font-family: var(--font-cormorant);
+    font-weight: 300;
+    font-size: clamp(3rem, 8vw, 7rem);
+    line-height: 1.1;
+    color: var(--brown-gray);
+  }
+
+  .nav-link {
+    @apply font-inter text-[0.78rem] font-normal uppercase tracking-[0.12em] text-brown-light transition-colors duration-300;
+  }
+
+  .nav-link:hover {
+    @apply text-brown-gray;
+  }
+
+  .cta-button {
+    @apply inline-flex items-center gap-2 border border-brown-light px-6 py-3 font-cormorant text-lg text-brown-gray transition-colors duration-300;
+  }
+
+  .cta-button:hover {
+    @apply bg-sage-light;
+  }
+
+  .form-input {
+    @apply w-full border-0 border-b border-warm-beige bg-transparent pb-2 outline-none transition-colors duration-300 focus:border-sage;
+  }
+
+  .ghost-button {
+    @apply border border-brown-light px-6 py-2.5 font-inter text-[0.78rem] uppercase tracking-[0.12em] text-brown-light transition-colors duration-300 hover:bg-sage-light hover:text-brown-gray;
+  }
+
+  .primary-button {
+    @apply bg-sage px-6 py-2.5 font-inter text-[0.78rem] uppercase tracking-[0.12em] text-off-white transition-colors duration-300 hover:bg-brown-gray;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease;
+}
+
+.image-hover {
+  transition: transform 0.6s ease;
+}
+
+.image-hover:hover {
+  transform: scale(1.02);
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "demo-notebook-public",
+    "slug": "city-light-notes",
+    "title": "City Light Notes",
+    "motivation": "记录城市夜晚的光线变化，探索人与空间的关系。",
+    "observations": "路灯、橱窗与车灯在不同时间段形成截然不同的色温层次。",
+    "references": [],
+    "status": "in-progress",
+    "publishStatus": "published",
+    "visibility": "public",
+    "moodboard": [],
+    "shootingPlan": [
+      "黄昏至蓝调时刻",
+      "雨夜反光"
+    ],
+    "progress": [],
+    "relatedSeries": [],
+    "createdAt": "2026-06-12T00:00:00.000Z",
+    "updatedAt": "2026-06-12T11:49:07.468Z"
+  },
+  {
+    "id": "demo-notebook-private",
+    "slug": "draft-portrait-study",
+    "title": "Portrait Study (Draft)",
+    "motivation": "尚未公开的肖像拍摄构思，仅供内部整理。",
+    "observations": "",
+    "references": [],
+    "status": "drafting",
+    "publishStatus": "draft",
+    "visibility": "private",
+    "moodboard": [],
+    "shootingPlan": [],
+    "progress": [],
+    "relatedSeries": [],
+    "createdAt": "2026-06-12T00:00:00.000Z",
+    "updatedAt": "2026-06-12T00:00:00.000Z"
+  }
+]

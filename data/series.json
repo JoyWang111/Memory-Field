@@ -1,0 +1,58 @@
+[
+  {
+    "id": "demo-light-and-time",
+    "slug": "light-and-time",
+    "title": "Light & Time",
+    "coverImage": "https://picsum.photos/seed/myart-cover/1920/1080",
+    "description": "用镜头记录城市的呼吸与被遗忘的光线。这是一组用于预览详情页排版的示例系列。",
+    "photos": [
+      {
+        "id": "demo-photo-1",
+        "src": "https://picsum.photos/seed/myart-01/1600/1000",
+        "title": "Morning Window",
+        "caption": "清晨的第一道光，落在未整理的床单上。"
+      },
+      {
+        "id": "demo-photo-2",
+        "src": "https://picsum.photos/seed/myart-02/900/1125",
+        "title": "Side Street",
+        "caption": "巷口停着一辆旧自行车。"
+      },
+      {
+        "id": "demo-photo-3",
+        "src": "https://picsum.photos/seed/myart-03/900/1125",
+        "title": "After Rain",
+        "caption": "雨后的地面像一面碎镜。"
+      },
+      {
+        "id": "demo-photo-4",
+        "src": "https://picsum.photos/seed/myart-04/1600/1000",
+        "title": "Long Exposure",
+        "caption": "车流在夜里变成一条发光的河。"
+      },
+      {
+        "id": "demo-photo-5",
+        "src": "https://picsum.photos/seed/myart-05/900/1125",
+        "title": "Quiet Corner"
+      },
+      {
+        "id": "demo-photo-6",
+        "src": "https://picsum.photos/seed/myart-06/900/1125",
+        "caption": "无人经过的下午，影子比人更长。"
+      },
+      {
+        "id": "demo-photo-7",
+        "src": "https://picsum.photos/seed/myart-07/1600/1000",
+        "title": "Last Light",
+        "caption": "太阳落下之前，一切都变得柔软。"
+      }
+    ],
+    "year": "2026",
+    "featured": true,
+    "status": "published",
+    "likes": 0,
+    "views": 3,
+    "createdAt": "2026-06-12T00:00:00.000Z",
+    "updatedAt": "2026-06-12T11:55:25.013Z"
+  }
+]
